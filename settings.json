@@ -1,0 +1,7 @@
+{
+  "ai": {
+    "ai_service": "OpenAI",
+    "openai_api_key": "AIzaSyBoFekXiG6HizlFWrC57tDhsen_NK5YsME",
+    "gemini_api_key": ""
+  }
+}

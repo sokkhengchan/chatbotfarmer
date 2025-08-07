@@ -1,0 +1,668 @@
+[
+  {
+    "id": 74,
+    "user_id": 1,
+    "question": "What are the symptoms of rice blast?",
+    "answer": "សួស្តី! ខ្ញុំជាអ្នកជួយការកសិកម្ម។ តើអ្នកមានសំណួរអ្វីអំពីដំណាំរបស់អ្នក?",
+    "disease_type": "",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 13:12:12"
+  },
+  {
+    "id": 73,
+    "user_id": 1,
+    "question": "How do I prepare soil for planting rice?",
+    "answer": "Hello! I'm your agricultural assistant. How can I help you with your crops today?",
+    "disease_type": "",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 13:08:40"
+  },
+  {
+    "id": 72,
+    "user_id": 1,
+    "question": "How do I prepare soil for planting rice?",
+    "answer": "Hello! I'm your agricultural assistant. How can I help you with your crops today?",
+    "disease_type": "",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 13:08:34"
+  },
+  {
+    "id": 71,
+    "user_id": 1,
+    "question": "i want to ask you",
+    "answer": "Hello! I'm your agricultural assistant. How can I help you with your crops today?",
+    "disease_type": "",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 13:07:48"
+  },
+  {
+    "id": 70,
+    "user_id": 1,
+    "question": "have me how to put rice in earth",
+    "answer": "សួស្តី! ខ្ញុំជាអ្នកជួយការកសិកម្ម។ តើអ្នកមានសំណួរអ្វីអំពីដំណាំរបស់អ្នក?",
+    "disease_type": "",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 13:00:45"
+  },
+  {
+    "id": 69,
+    "user_id": 1,
+    "question": "hello",
+    "answer": "សួស្តី! ខ្ញុំជាអ្នកជួយការកសិកម្ម។ តើអ្នកមានសំណួរអ្វីអំពីដំណាំរបស់អ្នក?",
+    "disease_type": "",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 13:00:17"
+  },
+  {
+    "id": 68,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: the roots are rotting and the leaves are yellowing.",
+    "answer": "\nDisease: Root Rot\nConfidence: 33.33%\nTreatment: Reduce watering, apply root treatment\nSeverity: very high\n            ",
+    "disease_type": "root_rot",
+    "confidence": 0.3333333333333333,
+    "timestamp": "2025-08-06 12:45:22"
+  },
+  {
+    "id": 67,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: My rice leaves have brown spots, and the plant is wilting.",
+    "answer": "\nDisease: Rice Blast\nConfidence: 66.67%\nTreatment: Apply fungicide, improve drainage\nSeverity: high\n            ",
+    "disease_type": "rice_blast",
+    "confidence": 0.6666666666666666,
+    "timestamp": "2025-08-06 12:44:47"
+  },
+  {
+    "id": 66,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: My rice leaves have brown spots, and the plant is wilting.",
+    "answer": "\nDisease: Rice Blast\nConfidence: 66.67%\nTreatment: Apply fungicide, improve drainage\nSeverity: high\n            ",
+    "disease_type": "rice_blast",
+    "confidence": 0.6666666666666666,
+    "timestamp": "2025-08-06 12:44:46"
+  },
+  {
+    "id": 65,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: How do I grow rice?",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 12:44:04"
+  },
+  {
+    "id": 64,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: How do I grow rice?",
+    "answer": "\nជំងឺ: unknown\nទំនុកចិត្ត: 0.00%\nការព្យាបាល: Please provide more specific symptoms or consult an expert\nកម្រិតធ្ងន់ធ្ងរ: unknown\n                ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 12:43:55"
+  },
+  {
+    "id": 60,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: How do I grow rice?",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 12:43:50"
+  },
+  {
+    "id": 61,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: How do I grow rice?",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 12:43:50"
+  },
+  {
+    "id": 62,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: How do I grow rice?",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 12:43:50"
+  },
+  {
+    "id": 63,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: How do I grow rice?",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 12:43:50"
+  },
+  {
+    "id": 56,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: How do I grow rice?",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 12:43:49"
+  },
+  {
+    "id": 57,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: How do I grow rice?",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 12:43:49"
+  },
+  {
+    "id": 58,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: How do I grow rice?",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 12:43:49"
+  },
+  {
+    "id": 59,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: How do I grow rice?",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 12:43:49"
+  },
+  {
+    "id": 51,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: How do I grow rice?",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 12:43:48"
+  },
+  {
+    "id": 52,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: How do I grow rice?",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 12:43:48"
+  },
+  {
+    "id": 53,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: How do I grow rice?",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 12:43:48"
+  },
+  {
+    "id": 54,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: How do I grow rice?",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 12:43:48"
+  },
+  {
+    "id": 55,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: How do I grow rice?",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 12:43:48"
+  },
+  {
+    "id": 50,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: How do I grow rice?",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 12:43:46"
+  },
+  {
+    "id": 49,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: How do I grow rice?",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 12:43:13"
+  },
+  {
+    "id": 48,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: How do I grow rice?",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 12:43:11"
+  },
+  {
+    "id": 47,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: I see root rot on my potato plants.",
+    "answer": "\nDisease: Api Error\nConfidence: 0.00%\nTreatment: An error occurred with the OpenAI API. Details: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}\nSeverity: unknown\n            ",
+    "disease_type": "API Error",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 12:20:04"
+  },
+  {
+    "id": 46,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: How to plant rice",
+    "answer": "\nDisease: Api Error\nConfidence: 0.00%\nTreatment: An error occurred with the OpenAI API. Details: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}\nSeverity: unknown\n            ",
+    "disease_type": "API Error",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 12:01:41"
+  },
+  {
+    "id": 45,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: How to plant rice",
+    "answer": "\nDisease: Api Error\nConfidence: 0.00%\nTreatment: An error occurred with the OpenAI API. Details: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}\nSeverity: unknown\n            ",
+    "disease_type": "API Error",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 12:01:38"
+  },
+  {
+    "id": 44,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: How to plant rice",
+    "answer": "\nDisease: Api Error\nConfidence: 0.00%\nTreatment: An error occurred with the OpenAI API. Details: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}\nSeverity: unknown\n            ",
+    "disease_type": "API Error",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 12:01:36"
+  },
+  {
+    "id": 43,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: How to plant rice",
+    "answer": "\nDisease: Api Error\nConfidence: 0.00%\nTreatment: An error occurred with the OpenAI API. Details: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}\nSeverity: unknown\n            ",
+    "disease_type": "API Error",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 12:01:33"
+  },
+  {
+    "id": 42,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: How to plant rice",
+    "answer": "\nDisease: Api Error\nConfidence: 0.00%\nTreatment: An error occurred with the OpenAI API. Details: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}\nSeverity: unknown\n            ",
+    "disease_type": "API Error",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 12:01:30"
+  },
+  {
+    "id": 41,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: My tomato plant's leaves are turning yellow and have brown spots. Some of the leaves are starting to wilt. The plant is not growing as tall as it should be.",
+    "answer": "\nDisease: Error\nConfidence: 0.00%\nTreatment: Analysis failed. Please try again.\nSeverity: unknown\n            ",
+    "disease_type": "error",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:53:47"
+  },
+  {
+    "id": 40,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: My tomato plant's leaves are turning yellow and have brown spots. Some of the leaves are starting to wilt. The plant is not growing as tall as it should be.",
+    "answer": "\nDisease: Error\nConfidence: 0.00%\nTreatment: Analysis failed. Please try again.\nSeverity: unknown\n            ",
+    "disease_type": "error",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:53:44"
+  },
+  {
+    "id": 39,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: My tomato plant's leaves are turning yellow and have brown spots. Some of the leaves are starting to wilt. The plant is not growing as tall as it should be.",
+    "answer": "\nDisease: Error\nConfidence: 0.00%\nTreatment: Analysis failed. Please try again.\nSeverity: unknown\n            ",
+    "disease_type": "error",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:53:41"
+  },
+  {
+    "id": 38,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: My tomato plant's leaves are turning yellow and have brown spots. Some of the leaves are starting to wilt. The plant is not growing as tall as it should be.",
+    "answer": "\nDisease: Error\nConfidence: 0.00%\nTreatment: Analysis failed. Please try again.\nSeverity: unknown\n            ",
+    "disease_type": "error",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:53:38"
+  },
+  {
+    "id": 37,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: My tomato plant's leaves are turning yellow and have brown spots. Some of the leaves are starting to wilt. The plant is not growing as tall as it should be.",
+    "answer": "\nDisease: Error\nConfidence: 0.00%\nTreatment: Analysis failed. Please try again.\nSeverity: unknown\n            ",
+    "disease_type": "error",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:53:35"
+  },
+  {
+    "id": 36,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: My tomato plant's leaves are turning yellow and have brown spots. Some of the leaves are starting to wilt. The plant is not growing as tall as it should be.",
+    "answer": "\nDisease: Error\nConfidence: 0.00%\nTreatment: Analysis failed. Please try again.\nSeverity: unknown\n            ",
+    "disease_type": "error",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:53:32"
+  },
+  {
+    "id": 35,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: My tomato plant's leaves are turning yellow and have brown spots. Some of the leaves are starting to wilt. The plant is not growing as tall as it should be.",
+    "answer": "\nDisease: Error\nConfidence: 0.00%\nTreatment: Analysis failed. Please try again.\nSeverity: unknown\n            ",
+    "disease_type": "error",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:53:29"
+  },
+  {
+    "id": 34,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: My tomato plant's leaves are turning yellow and have brown spots. Some of the leaves are starting to wilt. The plant is not growing as tall as it should be.",
+    "answer": "\nDisease: Error\nConfidence: 0.00%\nTreatment: Analysis failed. Please try again.\nSeverity: unknown\n            ",
+    "disease_type": "error",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:52:51"
+  },
+  {
+    "id": 33,
+    "user_id": 1,
+    "question": "hello",
+    "answer": "I'm sorry, I encountered an error while trying to connect to the AI. Please check your internet connection or try again later.",
+    "disease_type": "",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:45:55"
+  },
+  {
+    "id": 32,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: hello",
+    "answer": "\nDisease: Error\nConfidence: 0.00%\nTreatment: Analysis failed. Please try again.\nSeverity: unknown\n            ",
+    "disease_type": "error",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:45:40"
+  },
+  {
+    "id": 31,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: hello",
+    "answer": "\nDisease: Error\nConfidence: 0.00%\nTreatment: Analysis failed. Please try again.\nSeverity: unknown\n            ",
+    "disease_type": "error",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:45:37"
+  },
+  {
+    "id": 30,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: hello",
+    "answer": "\nDisease: Error\nConfidence: 0.00%\nTreatment: Analysis failed. Please try again.\nSeverity: unknown\n            ",
+    "disease_type": "error",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:45:33"
+  },
+  {
+    "id": 29,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: hello",
+    "answer": "\nDisease: Error\nConfidence: 0.00%\nTreatment: Analysis failed. Please try again.\nSeverity: unknown\n            ",
+    "disease_type": "error",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:45:31"
+  },
+  {
+    "id": 28,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: hello",
+    "answer": "\nDisease: Error\nConfidence: 0.00%\nTreatment: Analysis failed. Please try again.\nSeverity: unknown\n            ",
+    "disease_type": "error",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:45:28"
+  },
+  {
+    "id": 27,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: hello",
+    "answer": "\nDisease: Error\nConfidence: 0.00%\nTreatment: Analysis failed. Please try again.\nSeverity: unknown\n            ",
+    "disease_type": "error",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:45:25"
+  },
+  {
+    "id": 26,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: hello",
+    "answer": "\nDisease: Error\nConfidence: 0.00%\nTreatment: Analysis failed. Please try again.\nSeverity: unknown\n            ",
+    "disease_type": "error",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:45:21"
+  },
+  {
+    "id": 25,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: hello",
+    "answer": "\nDisease: Error\nConfidence: 0.00%\nTreatment: Analysis failed. Please try again.\nSeverity: unknown\n            ",
+    "disease_type": "error",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:45:18"
+  },
+  {
+    "id": 24,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: hello",
+    "answer": "\nDisease: Error\nConfidence: 0.00%\nTreatment: Analysis failed. Please try again.\nSeverity: unknown\n            ",
+    "disease_type": "error",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:45:15"
+  },
+  {
+    "id": 23,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: hello",
+    "answer": "\nDisease: Error\nConfidence: 0.00%\nTreatment: Analysis failed. Please try again.\nSeverity: unknown\n            ",
+    "disease_type": "error",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:45:10"
+  },
+  {
+    "id": 21,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: Confidence",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:31:29"
+  },
+  {
+    "id": 22,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: Confidence",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:31:29"
+  },
+  {
+    "id": 19,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: Confidence",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:31:28"
+  },
+  {
+    "id": 20,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: Confidence",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:31:28"
+  },
+  {
+    "id": 18,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: Confidence",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:31:21"
+  },
+  {
+    "id": 17,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: hello",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:29:22"
+  },
+  {
+    "id": 16,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: ហាក្ថនឹេិ",
+    "answer": "\nជំងឺ: unknown\nទំនុកចិត្ត: 0.00%\nការព្យាបាល: Please provide more specific symptoms or consult an expert\nកម្រិតធ្ងន់ធ្ងរ: unknown\n                ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:28:04"
+  },
+  {
+    "id": 13,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: hello my fiend",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:27:43"
+  },
+  {
+    "id": 14,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: hello my fiend",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:27:43"
+  },
+  {
+    "id": 15,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: hello my fiend",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:27:43"
+  },
+  {
+    "id": 11,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: hello my fiend",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:27:42"
+  },
+  {
+    "id": 12,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: hello my fiend",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:27:42"
+  },
+  {
+    "id": 9,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: hello my fiend",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:27:41"
+  },
+  {
+    "id": 10,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: hello my fiend",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:27:41"
+  },
+  {
+    "id": 8,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: hello my fiend",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:27:40"
+  },
+  {
+    "id": 7,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: hello my fiend",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:25:36"
+  },
+  {
+    "id": 6,
+    "user_id": 1,
+    "question": "what kind how to grass?",
+    "answer": "Hello! I'm your agricultural assistant. How can I help you with your crops today?",
+    "disease_type": "",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:25:27"
+  },
+  {
+    "id": 5,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: hello my fiend",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:25:12"
+  },
+  {
+    "id": 4,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: hello my fiend",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:25:11"
+  },
+  {
+    "id": 3,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: grass",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:25:03"
+  },
+  {
+    "id": 2,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: grass",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 11:25:00"
+  },
+  {
+    "id": 1,
+    "user_id": 1,
+    "question": "Disease analysis for symptoms: hwllo",
+    "answer": "\nDisease: Unknown\nConfidence: 0.00%\nTreatment: Please provide more specific symptoms or consult an expert\nSeverity: unknown\n            ",
+    "disease_type": "unknown",
+    "confidence": 0.0,
+    "timestamp": "2025-08-06 09:07:06"
+  }
+]
